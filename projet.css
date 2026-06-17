@@ -1,0 +1,115 @@
+body 
+{
+margin: 0;
+font-family: Arial, sans-serif;
+background: url('dh4pq2z-8284e11d-9730-46cd-a046-2ecf1ac82b24.gif') center/cover no-repeat fixed;
+color: #333;
+}
+header 
+{
+background: url('demacia\ vice.gif') center/cover no-repeat;
+color: cyan;
+padding: 100px 20px;
+text-align: center;
+}
+nav 
+{
+  background: #333;
+  padding: 10px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+nav a {
+
+  color: cyan;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover 
+{
+  text-decoration: underline;
+}
+section 
+{
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+  background: magenta;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+h2 
+{
+  margin-top: 0;
+}
+.projets-list,
+.veille-list {
+  list-style: none;
+  padding: 0;
+}
+.projets-list li,
+.veille-list li {
+  margin: 10px 0;
+  padding: 10px;
+  background: lightpink;
+  border-radius: 5px;
+}
+form 
+{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input,
+textarea 
+{
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+button 
+{
+  background: #1a1a1a;
+  color:cyan;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+button:hover 
+{
+  background: #444;
+}
+#apropos,#parcours,#veille,#article-economie,#article-quotidien,#article-ethique,#projets
+{
+    width:fit-content;
+    font-weight: bold;
+    font-style: oblique;
+    color:cyan
+
+}
+#contact{
+   width:auto;
+   font-weight: lighter;
+   font-style: italic;
+   color:cyan
+}
+footer {
+    background-color: #111;        
+    color: cyan;                  
+    text-align: center;            
+    padding: 15px 0;              
+    margin-top: 40px;            
+    font-size: 14px;              
+    font-family: Arial, sans-serif;
+    border-top: 2px solid #444;   
+}
+
+footer p {
+    margin: 0;                 
+   }
+  
